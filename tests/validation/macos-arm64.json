@@ -1,0 +1,201 @@
+{
+  "additional_audio_passed": true,
+  "duration": 5,
+  "feature_frames": 236,
+  "formats": [
+    {
+      "dominant_hz": 93.75,
+      "duration": 5,
+      "format": "wav",
+      "passed": true
+    },
+    {
+      "dominant_hz": 93.75,
+      "duration": 5,
+      "format": "mp3",
+      "passed": true
+    },
+    {
+      "dominant_hz": 93.75,
+      "duration": 5,
+      "format": "m4a",
+      "passed": true
+    },
+    {
+      "dominant_hz": 93.75,
+      "duration": 5,
+      "format": "aiff",
+      "passed": true
+    },
+    {
+      "dominant_hz": 93.75,
+      "duration": 5,
+      "format": "flac",
+      "passed": true
+    },
+    {
+      "dominant_hz": 93.75,
+      "duration": 5.034666666666666,
+      "format": "aac",
+      "passed": true
+    },
+    {
+      "dominant_hz": 93.75,
+      "duration": 5,
+      "format": "caf",
+      "passed": true
+    }
+  ],
+  "frames": 240000,
+  "frequency_lights": [
+    {
+      "frequency_light_difference": 2.991283275462963,
+      "style": "Solar"
+    },
+    {
+      "frequency_light_difference": 0.8023611111111111,
+      "style": "Araw"
+    }
+  ],
+  "head_beat_impulse_difference": 0,
+  "instrument_strand_difference": 0.22226128472222223,
+  "left_light_gain": 28.099427326486154,
+  "low_frequency_accents": [
+    {
+      "low_hit_difference": 4.780734953703703,
+      "passed": true,
+      "style": "Ocean"
+    },
+    {
+      "low_hit_difference": 10.031684027777779,
+      "passed": true,
+      "style": "Araw"
+    },
+    {
+      "low_hit_difference": 2.314730902777778,
+      "passed": true,
+      "style": "Prism"
+    }
+  ],
+  "parol_brightness_ratio_reference": 0.8982584697348722,
+  "passed": true,
+  "protected_scenes": [
+    {
+      "pixel_identical_reference": true,
+      "style": "Signal"
+    },
+    {
+      "pixel_identical_reference": true,
+      "style": "Retro"
+    },
+    {
+      "pixel_identical_reference": true,
+      "style": "90s PC"
+    },
+    {
+      "pixel_identical_reference": true,
+      "style": "Solar"
+    },
+    {
+      "pixel_identical_reference": true,
+      "style": "Araw"
+    }
+  ],
+  "refinements_passed": true,
+  "right_light_gain": 26.884759358288772,
+  "scoped_changes_passed": true,
+  "smooth_frame_passed": true,
+  "stereo_lighting_passed": true,
+  "styles": [
+    {
+      "frequency_difference": 4.680245949074074,
+      "gpu_ms": 0.34012505784630775,
+      "hd_gpu_ms": 2.5760831777006388,
+      "nonblank": true,
+      "one_frame_difference": 0.047298900462962964,
+      "pause_seek_deterministic": true,
+      "style": "Signal",
+      "time_difference": 0.6010894097222222
+    },
+    {
+      "frequency_difference": 7.753450520833334,
+      "gpu_ms": 9.166124975308776,
+      "hd_gpu_ms": 54.42516668699682,
+      "nonblank": true,
+      "one_frame_difference": 1.4097916666666668,
+      "pause_seek_deterministic": true,
+      "style": "Ocean",
+      "time_difference": 11.259357638888888
+    },
+    {
+      "frequency_difference": 2.7283955439814815,
+      "gpu_ms": 0.29204157181084156,
+      "hd_gpu_ms": 2.240583300590515,
+      "nonblank": true,
+      "one_frame_difference": 0.34639322916666665,
+      "pause_seek_deterministic": true,
+      "style": "Retro",
+      "time_difference": 4.089714988425926
+    },
+    {
+      "frequency_difference": 0.22111979166666668,
+      "gpu_ms": 0.44137495569884777,
+      "hd_gpu_ms": 1.2723749969154596,
+      "nonblank": true,
+      "one_frame_difference": 0.12339699074074074,
+      "pause_seek_deterministic": true,
+      "style": "90s PC",
+      "time_difference": 1.542349537037037
+    },
+    {
+      "frequency_difference": 4.459053819444445,
+      "gpu_ms": 1.41737493686378,
+      "hd_gpu_ms": 11.37054176069796,
+      "nonblank": true,
+      "one_frame_difference": 0.11175636574074074,
+      "pause_seek_deterministic": true,
+      "style": "Solar",
+      "time_difference": 3.696144386574074
+    },
+    {
+      "frequency_difference": 3.2017505787037037,
+      "gpu_ms": 0.38866675458848476,
+      "hd_gpu_ms": 4.7420416958630085,
+      "nonblank": true,
+      "one_frame_difference": 1.1406814236111111,
+      "pause_seek_deterministic": true,
+      "style": "Araw",
+      "time_difference": 2.320827546296296
+    },
+    {
+      "frequency_difference": 3.5682609953703706,
+      "gpu_ms": 0.8337500039488077,
+      "hd_gpu_ms": 8.268958190456033,
+      "nonblank": true,
+      "one_frame_difference": 1.1148900462962963,
+      "pause_seek_deterministic": true,
+      "style": "Prism",
+      "time_difference": 21.402711226851853
+    },
+    {
+      "frequency_difference": 5.333392650462963,
+      "gpu_ms": 0.952583272010088,
+      "hd_gpu_ms": 10.390374809503555,
+      "nonblank": true,
+      "one_frame_difference": 0.026850405092592594,
+      "pause_seek_deterministic": true,
+      "style": "Parol",
+      "time_difference": 1.2950303819444444
+    },
+    {
+      "frequency_difference": 1.188326099537037,
+      "gpu_ms": 2.5621249806135893,
+      "hd_gpu_ms": 19.786500139161944,
+      "nonblank": true,
+      "one_frame_difference": 0.23700231481481482,
+      "pause_seek_deterministic": true,
+      "style": "Magnetic Ink",
+      "time_difference": 8.035814525462962
+    }
+  ]
+}
