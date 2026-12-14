@@ -1,0 +1,6 @@
+.DS_Store
+*.app/
+__pycache__/
+*.pyc
+*.f32
+UI-Validation.flag
