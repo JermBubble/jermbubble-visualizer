@@ -1,0 +1,15 @@
+[
+  {
+    "asset": "solar-plasma-v3.png",
+    "reference": "User-supplied Solar concept render",
+    "prompt": "Use case: style-transfer / compositing. Reference image 1 is the user's OWN approved Solar visualizer concept. Produce a production SURFACE MATERIAL TEXTURE for a 3D sun shader matching the original render's extraordinary fine golden-orange molten plasma curls and dark maroon cellular turbulence. Output a seamless wide 2:1 equirectangular-style texture field, about 2048x1024, uniformly filled edge to edge with intricate incandescent gold, amber, orange and deep red plasma filaments, varying fine and broad curving granules. It must be a FLAT UNLIT MATERIAL MAP, not a sphere rendering: no circular silhouette, no rim, no outside corona, no black background, no starfield, no UI or text, no perspective. Preserve the original source's detailed swirling plasma identity, high-frequency filaments, bright branching veins and deep dark red pockets, with a broad balanced tonal range. The app will map this material onto a geometrical 3D spherical surface with live frequency-controlled light and separate animated corona rays. This is not a screenshot or a finished visualization frame.",
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "parol-sprites-v3.png",
+    "reference": "parol.png",
+    "prompt": "Use case: background-extraction. Input 1 is our original Parol visualizer artwork. Extract ALL SEVEN Filipino star lanterns, their rings, glowing paper/capiz panes, hanging cords and tassels as a single FULL-CANVAS TRANSPARENT animation atlas. Keep every lantern in EXACTLY THE SAME position, scale and pose in the original 16:9 image. Remove only the dark teal background and any ambient dust. All pixels outside the seven lanterns, their cords and tassels must be actually transparent, including spaces between cords and between frame spokes. Preserve original colors, fine details and materials. Do not crop, center, rescale or rearrange any lantern, do not add text or objects. The app will independently transform and light each lantern in this atlas with a very small natural pendulum sway. This is a clean alpha compositing layer; not a screenshot and not a new design.",
+    "transparent_background": true,
+    "tool": "Built-in image_gen.imagegen"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "asset": "prism-glass-v3.png",
+  "reference": "User-supplied Prism concept render",
+  "prompt": "Use case: style-transfer / compositing. Reference image 1 is the user's OWN approved Prism visualizer render. Create a wide 2:1 production MATERIAL MAP for its translucent iridescent sculpted glass, to be applied onto live procedural ribbon geometry. Match the reference's liquid-glass optical detail: flowing cyan/teal, amethyst violet, soft rose, amber refraction, fine internal caustic veins, silky translucent glints, rich glass color gradients. Fill the canvas edge to edge as a FLAT macro material texture with organic continuous swirls and fine clear details. Do NOT render ribbon silhouettes, physical objects, beads, floor, perspective, background, UI, borders or text. No white paper or black vignette. This is only the iridescence/transmission/caustic texture, not a finished scene. Maintain an elegant restrained blue-purple base with small warm amber accents; avoid a broad rainbow palette.",
+  "tool": "Built-in image_gen.imagegen"
+}

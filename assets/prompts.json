@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "ocean.png",
+    "reference": "../visualizer-concepts/02-ocean.png",
+    "prompt": "Use case: precise-object-edit / compositing. Input image 1 is our OWN approved visualizer concept. Prepare a production ART LAYER for the native Mac app, preserving the approved scene identity, visual quality, palette and composition. This is NOT a new design proposal. Preserve the beautiful emerald rolling wave, natural water, foam lip and distant blue-hour horizon. Remove the outer Mac app UI, all menus, controls, borders, and the OCEAN text. Extend/recompose only as needed to fill a clean 16:9 canvas with the sea scene. The surf is the focal subject, and the new composition should match the approved scene closely. Do not include any text, watermark, software controls, other characters, extra objects, stock marks, third-party logos or border. The entire output is the scene art itself. High-quality landscape 16:9 production image.",
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "pc.png",
+    "reference": "../visualizer-concepts/04-jermbubble-90s-pc-v2.png",
+    "prompt": "Use case: precise-object-edit / compositing. Input image 1 is our OWN approved visualizer concept. Prepare a production ART LAYER for the native Mac app, preserving the approved scene identity, visual quality, palette and composition. This is NOT a new design proposal. Preserve the exact recognizable cute green hooded smiling ghost character at the beige 1996 PC, its pose facing the monitor, the desk, speakers, lamp, tower, plain green mug, room, materials and lighting. Remove all outer Mac app UI, sidebar, header and transport controls. IMPORTANT: make the CRT display a CLEAN dark almost-black green glass screen with subtle dim glass reflections ONLY: NO waveform, NO dots, NO text or scan artwork, because live audio traces will be drawn on it by the app. Preserve the screen's shape and monitor position. Keep the monitor screen unobscured and occupying about the center-right of the scene. The scene must fill a standalone clean 16:9 canvas; no app chrome or text. Do not include any text, watermark, software controls, other characters, extra objects, stock marks, third-party logos or border. The entire output is the scene art itself. High-quality landscape 16:9 production image.",
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "parol.png",
+    "reference": "../visualizer-concepts/08-parol.png",
+    "prompt": "Use case: precise-object-edit / compositing. Input image 1 is our OWN approved visualizer concept. Prepare a production ART LAYER for the native Mac app, preserving the approved scene identity, visual quality, palette and composition. This is NOT a new design proposal. Preserve the seven beautiful Filipino five-point star lanterns, bamboo-like circular frames, translucent paper/capiz texture, tassels, color, placement and midnight teal background. Remove all outer Mac app UI, all typography, menus and playback controls. Remove the large golden wavy connecting lines and floating glowing particles behind the lanterns, leaving a quieter dark backdrop: the app will draw live music-driven light paths and particles. Keep all seven lanterns completely visible, with sufficient space around them. Standalone clean 16:9 canvas. Do not include any text, watermark, software controls, other characters, extra objects, stock marks, third-party logos or border. The entire output is the scene art itself. High-quality landscape 16:9 production image.",
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "garden.png",
+    "reference": "../visualizer-concepts/09-garden.png",
+    "prompt": "Use case: precise-object-edit / compositing. Input image 1 is our OWN approved visualizer concept. Prepare a production ART LAYER for the native Mac app, preserving the approved scene identity, visual quality, palette and composition. This is NOT a new design proposal. Preserve the beautiful bioluminescent plants, their relative positions, fine glowing veins, colorful buds and dark ground. Remove the outer app UI, sidebar, labels, controls and all typography. Remove detached floating pollen particles and the large concentric root-ring lines; the app will generate those dynamically from the audio. Keep plant stems connected to the dark ground with uncluttered negative space above. Standalone clean 16:9 canvas, composition close to the approved art. Do not include any text, watermark, software controls, other characters, extra objects, stock marks, third-party logos or border. The entire output is the scene art itself. High-quality landscape 16:9 production image.",
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "magnetic.png",
+    "reference": "../visualizer-concepts/10-magnetic-ink.png",
+    "prompt": "Use case: precise-object-edit / compositing. Input image 1 is our OWN approved visualizer concept. Prepare a production ART LAYER for the native Mac app, preserving the approved scene identity, visual quality, palette and composition. This is NOT a new design proposal. Preserve the polished black ferrofluid sculpture, its irregular curled liquid ribbons and smooth spires, round plinth, blue edge light and copper reflections. Remove all outer app UI, labels and typography. Remove the detached hovering droplets so the app can draw moving droplets from the actual music. Keep the complete main sculpture and shallow pool visible. Standalone clean 16:9 canvas, no additional symbols or text. Do not include any text, watermark, software controls, other characters, extra objects, stock marks, third-party logos or border. The entire output is the scene art itself. High-quality landscape 16:9 production image.",
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "snow.png",
+    "reference": "../visualizer-concepts/11-snow.png",
+    "prompt": "Use case: precise-object-edit / compositing. Input image 1 is our OWN approved visualizer concept. Prepare a production ART LAYER for the native Mac app, preserving the approved scene identity, visual quality, palette and composition. This is NOT a new design proposal. Preserve the layered snow dunes and distant snow-covered pines, cold blue-gray twilight mist and lighting. Remove all outer Mac app UI, menus, labels and typography. IMPORTANT: remove ALL airborne flakes, large foreground snow crystals and bright suspended swirling snow-particle trails: the sky should be quiet and hazy with NO airborne snow, because the app will draw genuinely moving flakes and music-driven wind trails in real time. Keep the snowy ground and trees. Standalone clean 16:9 canvas. Do not include any text, watermark, software controls, other characters, extra objects, stock marks, third-party logos or border. The entire output is the scene art itself. High-quality landscape 16:9 production image.",
+    "tool": "Built-in image_gen.imagegen"
+  }
+]

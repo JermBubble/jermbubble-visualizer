@@ -1,0 +1,23 @@
+[
+  {
+    "asset": "pc-room-v2.png",
+    "reference": "pc.png",
+    "prompt": "Use case: precise-object-edit. Edit target image 1 is our own PC visualizer art. Create a clean background plate for independent character animation. Remove the ENTIRE green hooded character, head, torso, arms and hands, also remove the green magical ribbons and all floating bubbles. Reconstruct the room and desk naturally behind them, with the purple office chair remaining. CRITICAL INVARIANTS: identical camera view and 16:9 composition, keep the beige CRT screen and bezel, tower, speakers, lamp, keyboard, mouse, mug and floppy disk in EXACTLY the same positions and proportions. The CRT screen must remain blank dark green glass. The left half where the character used to be is the empty chair at the desk, with natural room behind. Preserve original lighting, textures and retro room. No text, UI, waveform, code or symbols. This is an animation background plate, not an app screenshot.",
+    "transparent_background": false,
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "pc-head-v2.png",
+    "reference": "pc.png",
+    "prompt": "Use case: background-extraction. Edit target image 1 is our own PC scene with the green hooded JermBubble character. Extract ONLY the complete hooded HEAD and face of that exact character as a clean transparent animation sprite. Include the full outer hood silhouette from the peak to the lower hood edge just under the chin. Include its same cute glossy black round face, two bright mint green oval eyes and smile, its exact textured deep green hood and green seams. Preserve the EXACT position, SCALE and three-quarter facing right angle as image 1. The output must be the same wide 16:9 full-canvas layout, with head located where it was in the source at approximately x 0.10 to 0.40 and y 0.10 to 0.55. ALL OTHER PIXELS TRANSPARENT. No body, arms, chair, room, monitor, background, shadows, bubbles or green ribbons. Complete clean alpha around the head; do not crop, center or enlarge the head. This layer will rotate independently on top of the original scene.",
+    "transparent_background": true,
+    "tool": "Built-in image_gen.imagegen"
+  },
+  {
+    "asset": "pc-body-v2.png",
+    "reference": "pc.png",
+    "prompt": "Use case: background-extraction. Edit target image 1 is our own PC scene with the green hooded JermBubble character. Extract ONLY the character's TORSO, cloak collar, gem clasps, arms and hands resting at the keyboard, as a clean transparent animation layer. Remove the hooded HEAD entirely above the neck/collar. Keep the original exact posture, clothing details and positions, hands included. Preserve the EXACT SCALE and position in the full original wide 16:9 canvas: the torso is lower left, hands reach toward keyboard near the middle bottom. ALL OTHER PIXELS TRANSPARENT including the room, desk, chair, computer, keyboard and mouse. No bubbles or green ribbons. Do not recenter, crop or enlarge the torso. A clean alpha isolated body sprite, for compositing with a separately animated head. The lower collar may have a small natural dark neck opening, which the head sprite will cover.",
+    "transparent_background": true,
+    "tool": "Built-in image_gen.imagegen"
+  }
+]
